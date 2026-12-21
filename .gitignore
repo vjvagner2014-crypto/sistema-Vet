@@ -1,0 +1,8 @@
+
+cadastros_pets.txt
+estoque.txt
+historico_estoque.txt
+*.db
+.env
+__pycache__/
+*.pyc
